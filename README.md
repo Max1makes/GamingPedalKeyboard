@@ -24,4 +24,4 @@ Troubleshooting:<br>
  - Unplug all cables
  - Plug in the arduino data cable, then the keyboard
  - Wait 20 seconds, check if it is working
- - If there is strange behaviour, try adding an extrnal power supply to the Arduino (see parts list)
+ - If there is strange behaviour, try adding an external power supply to the Arduino (see parts list)
