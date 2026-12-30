@@ -2,6 +2,9 @@ Click the button below to download the code:<br>
  [![Download Code](https://img.shields.io/badge/Download-.ino-blue?style=for-the-badge&logo=github)](https://github.com/Max1makes/GamingPedalKeyboard/releases/download/V1.1/PedalKeyboard_Leonardo_RotaryEncoder.ino)
 <br>
 <br>
+[Filtered Beta with App](https://github.com/Max1makes/GamingPedalKeyboard/tree/claude/trusting-gates-4i4ohp): newest version, with speed filtering and a settings app<br>
+<br>
+<br>
 WIP! See https://youtu.be/lx6oRmMFdbE<br>
 Build Guide Video: https://youtu.be/5P32R86th74<br>
 <br>
